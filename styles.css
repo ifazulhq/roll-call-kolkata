@@ -1140,8 +1140,8 @@ html[data-theme="dark"] .map-canvas::after {
   z-index: 2;
   display: grid;
   place-items: center;
-  width: 38px;
-  height: 38px;
+  width: 30px;
+  height: 30px;
   padding: 0;
   border: 1px solid var(--ink);
   border-radius: 50%;
@@ -1191,7 +1191,7 @@ html[data-theme="dark"] .pin.is-active {
 
 .pin-num {
   font-family: var(--font-mono);
-  font-size: 0.7rem;
+  font-size: 0.58rem;
   font-weight: 400;
   line-height: 1;
 }
@@ -1589,7 +1589,7 @@ html[data-theme="dark"] .spotlight {
   text-align: center;
 }
 
-/* ---------- ten stops ---------- */
+/* ---------- the fifty stops ---------- */
 
 .stops-section {
   background: var(--bg);
@@ -2624,12 +2624,12 @@ html[data-theme="dark"] .site-footer {
   }
 
   .pin {
-    width: 44px;
-    height: 44px;
+    width: 24px;
+    height: 24px;
   }
 
   .pin-num {
-    font-size: 0.74rem;
+    font-size: 0.52rem;
   }
 
   .map-compass {
@@ -2672,6 +2672,10 @@ html[data-theme="dark"] .site-footer {
   .stop--pair .stop-media img,
   .stop--pair.is-offset .stop-media img {
     aspect-ratio: 3 / 2;
+  }
+
+  .stop--wide {
+    background: var(--surface);
   }
 
   .stop--wide .stop-media img {
@@ -2805,6 +2809,19 @@ html[data-theme="dark"] .site-footer {
 }
 
 @media (max-width: 520px) {
+  .pin {
+    width: 22px;
+    height: 22px;
+  }
+
+  .pin-num {
+    font-size: 0.5rem;
+  }
+
+  .map-stamp {
+    display: none;
+  }
+
   .hero-title {
     font-size: clamp(2.8rem, 14.6vw, 4rem);
   }
@@ -2878,6 +2895,17 @@ html[data-theme="dark"] .site-footer {
 
   .fact-value {
     font-size: 1.15rem;
+  }
+}
+
+@media (max-width: 360px) {
+  .pin {
+    width: 20px;
+    height: 20px;
+  }
+
+  .pin-num {
+    font-size: 0.46rem;
   }
 }
 

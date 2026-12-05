@@ -275,7 +275,7 @@
     renderSpotlight(active, focusDirection);
   }
 
-  /* ---------- ten stops ---------- */
+  /* ---------- the fifty stops ---------- */
 
   $("#listKicker").textContent = data.list.kicker;
   $("#listTitle").textContent = data.list.title;
@@ -363,7 +363,7 @@
       }
 
       return '<article class="stop ' + layout + ' accent-' + esc(spot.accent) +
-        ' reveal" id="spot-' + index + '" data-index="' + index + '" style="--i:' + index + '">' +
+        ' reveal" id="spot-' + index + '" data-index="' + index + '" style="--i:' + (index % 4) + '">' +
         stopMedia(spot) + body +
         "</article>";
     })
